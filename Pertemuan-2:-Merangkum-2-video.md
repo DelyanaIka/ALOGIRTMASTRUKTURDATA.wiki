@@ -4,31 +4,38 @@
 3. RUNNNING TIME SUATU ALGORITMA (BIG O NOTATION)
 ----
 Algoritma merupakan sekumpulan instruksi untuk menyelesaikan suatu masalah.
+----
+Simple Search : 
+**Algoritma sederhana dan mudah dimengerti tetapi tidak efektif dikarenakan mencari dengan element satu per satu**
+
 Binary Search :
-1. mencari suatu kata dalam suatu kamus, kata diawali dengan huruf k, 1st step halaman dari awal, kamus = menyimpan suatu kata dalam urutan alphabet, akan tetapi huruf k dibagian tengah alphabet jadi start tidak dari halaman pertama melainkan dari halaman tengah  
-2. Kasus pencarian kata = search problem
-* solusi = menggunakan binary search = suatu algoritma  yang inputannya suatu list terurut, fungsi binary search mengembalikan posisi dari kata tersebut tetapi jika kata yang dicari tidak ada maka hasil binary search mengembalikan kata null (kosong).
+**Algoritma dengan cara membagi semua elemen menjadi dua bagian dan memeriksa nilai tengah tersebut berada pada sebelah kiri atau sebelah kanan**
 
-cara sederhana (simple search) : 
-stupid seacrh = nebak angka, setiap tebakan mengeliminasi 1 angka saja
+Kasus pencarian kata = Search Problem
+* Solusi = menggunakan binary search = suatu algoritma  yang inputannya suatu list terurut, fungsi binary search mengembalikan posisi dari kata tersebut tetapi jika kata yang dicari tidak ada maka hasil binary search mengembalikan kata null (kosong).
 
-cara menggunakan binary search : (setengah dari angka)
-memulai dari tengah sudah mengeliminasi setengah dari total angkanya, memulai dari setengah angka diatas angka tengah berhasil eliminasi setengah angka berikutnya, 
+## Perbedaan Performa Binary Search dan Simple Search : 
 
-Performa Binary Search : 
-elemen sejumlah n menggunakan binary search membutuhkan log2 n tahapan, kalau menggunakna simple search membutuhkan n tahapan. 
+* Binary Search : 
+  * Element sejumlah n menggunakan binary search membutuhkan log2 n tahapan.
+  * Memulai menebak angka dari tengah yang dapat mengeliminasi setengah dari total angkanya begitupun seterusnya
+* Simple Search : 
+  * Element sejumlah n membutuhkan n tahapan sehingga tidak efisien dan tidak efektif. 
+  * Menebak angka, setiap tebakan mengeliminasi 1 angka saja hingga n element
 
 Logaritma = kebalikan dari eksponensial
-Big O Notation, ketika bertemu dengan ekspresi log maka log yang dimaksud adalah log dengan basis 2.
+**Big O Notation**, ketika bertemu dengan ekspresi log maka log yang dimaksud adalah **log dengan basis 2**.
 
-ketika melakukan pencarian dengan simple search harus melakukan pengecekan pada setiap element (cek elemen sebanyak n)
-melakukan pencarian binary search log n elemen (basis 2), melakukan pengecekkan sebanyak hasil log n.
-*binary search* hanya berfungsi pada listnya terurut
+Ketika melakukan pencarian dengan simple search harus melakukan pengecekan pada setiap element (cek elemen sebanyak n)
+Ketika melakukan pencarian binary search log n elemen (basis 2), melakukan pengecekkan sebanyak hasil log n.
+
+**Binary Search hanya berfungsi pada listnya terurut**
 
 Binary search menggunakan python : 
-menampung sekumpulan nilai dalam array (list), konsep indeks dimulai dari 0 
-terdapat suatu fungsi dalam nama binary search menerima 2 parameter (parameter 1 : sorted array atau list terurut dan parameter 2 : merupakan item yang dicari dan jika item terdapat dalam list maka akan mengembalikan posisi item tersebut didalam listnya).
-untuk setiap tahap dalam pencarian memantau posisi array.
+* Menampung sekumpulan nilai dalam array (list) dengan konsep indeks dimulai dari 0 
+* Terdapat suatu fungsi dalam nama Binary Search menerima 2 parameter :
+  * Parameter 1 : sorted array atau list terurut
+  * Parameter 2 : merupakan item yang dicari dan jika item terdapat dalam list maka akan mengembalikan posisi item tersebut didalam listnya
 
 **VERSI PYTHON 2**
 
