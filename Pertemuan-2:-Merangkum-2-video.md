@@ -40,26 +40,26 @@ Binary search menggunakan python :
 **VERSI PYTHON 2**
 
 1. list array (mengetahui low dan high index)
-``` 
+```python
 low = 0
 high = len(list)-1
 ```
 ![image](https://github.com/DelyanaIka/ALOGIRTMASTRUKTURDATA/assets/162101251/76d2f1fe-5292-4daf-a6ea-8068a16122e6)
 
 2. cek element tengah : 
-``` 
+```python
 mid = (low+high)/2
 guess = list[mid]
 ```
 nilai tengah akan dibulatkan kebawah oleh python ketika hasil penjumlahan low and high tidak berupa bilangan .... (textbook python 2)
 
 3. kalau guessnya terlalu guess too low dari item maka perlu disesuaikan dan jika too high maka perlu disesuaikan
-```
+```python
 if guess < item:
  low = mid + 1
 ```
 **VERSI PYTHON 3**
-```
+```python
 def binary_seacrh(list,item):
   low = 0
   high = len(list)-1
@@ -79,7 +79,7 @@ my_list = [1,3,5,7,9]
 print(binary_seacrh(my_list,3)) # => 1
 ```
 
-```
+```python
 print(binary_search(my_list, -1)) # => None
 ```
 
@@ -129,16 +129,3 @@ Daftar Big O Notation (Urutan tercepat hingga terlambat) :
 
 **Perbandingan 5 jenis Big O Notation:**
 ![image](https://github.com/DelyanaIka/ALOGIRTMASTRUKTURDATA/assets/162101251/4df8ab2a-e644-42bf-9569-d8fcc384d907)
-
-Runtime algoritma diekspresikan dengan Big O Notation
-
-
-
-
- 
-
-
-
-
-
-
