@@ -98,13 +98,14 @@ jumlah item ukuran besar, binary search jauh lebih cepat dibandingkan simple sea
 
 Big O Notation tidak mengekspresikan suatu algoritma dalam satuan detik, Big O Notation memungkinkan untuk membandingkan jumlah operasi dimana Big O Notation bagaimana kecepatan suatu algoritma berkembang (Kecepatan Algoritma tidak diukur dalam satuan detik melainkan diukur dari pertumbuhan jumlah operasinya).
 
-**Fungsi Big O Notation : **
+**Fungsi Big O Notation :**
 * Mencari tahu seberapa cepat peningkatan dari runtime suatu algoritma seiring meningkatnya jumlah input
 
 Binary Search membutuhkan sejumlah Log n operasi untuk cek list sejumlah n.  
 Running Time Binary Search untuk diekspresikan dalam Big O Notation adalah O(Log n).
 
 Secara umum penulisan Big O Notation : 
+
 ![image](https://github.com/DelyanaIka/ALOGIRTMASTRUKTURDATA/assets/162101251/6e9677d1-6f66-405f-a478-e5b64aefe504)
 
 Studi Kasus : Menggambar 16 kotak
